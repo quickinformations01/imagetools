@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .mesh-bg {
+    background-color: #0f172a;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(215, 98%, 61%, 0.2) 0px, transparent 50%), 
+      radial-gradient(at 100% 0%, hsla(183, 94%, 70%, 0.15) 0px, transparent 50%), 
+      radial-gradient(at 100% 100%, hsla(263, 88%, 59%, 0.2) 0px, transparent 50%), 
+      radial-gradient(at 0% 100%, hsla(215, 98%, 61%, 0.15) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .glass-subtle {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .glass-dropdown {
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #0284c7, #4f46e5);
+    box-shadow: 0 8px 25px -5px rgba(99, 102, 241, 0.4);
+  }
+
+  /* Custom scrollbar for frosted glass theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+}

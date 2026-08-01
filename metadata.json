@@ -1,0 +1,6 @@
+{
+  "name": "PixelCraft PWA Image Studio",
+  "description": "Offline-ready PWA suite for batch image editing, resizing, compression, format conversion (PNG, JPEG, WEBP, PDF), cropping, adjustments, and watermark.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
